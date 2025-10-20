@@ -1,0 +1,2 @@
+# Showcasing-a-Java-Mini-Project-Real-Time-Customer-DI-with-MySQL.-
+Developed a full-stack application using Spring Core for Inversion of Control (IoC)/Dependency Injection (DI), implementing a clear DAO (Data Access Object), Service, and Controller layered architecture customer data validation,  MySQL Database via JDBC. Key takeaway: Solid grasp of Spring component scanning and configuring data sources.
